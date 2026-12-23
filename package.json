@@ -236,6 +236,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.12.1",
     "@hookform/resolvers": "^5.2.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@playwright/test": "^1.61.1",
     "@tailwindcss/postcss": "^4",
     "@testing-library/jest-dom": "^6.9.1",
@@ -244,6 +245,7 @@
     "@types/node": "^20",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
+    "@types/turndown": "^5.0.6",
     "@vitejs/plugin-react": "^6.0.3",
     "@vitest/coverage-v8": "^4.1.10",
     "axe-core": "^4.12.1",
@@ -261,6 +263,7 @@
     "shiki": "^4.0.1",
     "tailwindcss": "^4",
     "tsup": "^8.5.0",
+    "turndown": "^7.2.5",
     "typescript": "^5",
     "vite": "^8.1.4",
     "vitest": "^4.1.10",
