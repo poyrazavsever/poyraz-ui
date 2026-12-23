@@ -1,3 +1,4 @@
+/// <reference types="next/types/global" />
 import TurndownService from "turndown";
 import { AGENT_SITE } from "./site";
 
